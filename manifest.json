@@ -1,0 +1,27 @@
+{
+  "slug": "nuvemshop-desconto-pix-inteligente-margem-re",
+  "name": "Nuvemshop Desconto PIX Inteligente & Margem Real",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Checkout & Conversão",
+  "pitch_summary": "Calcula o desconto ótimo no PIX vs custo de parcelamento sem juros + taxa de gateway + frete na Nuvemshop, preservando o piso de margem de contribuição do lojista.",
+  "price_display": "R$ 49,90/mês na Nuvemshop App Store",
+  "actions": [
+    "otimizar_desconto_pix",
+    "auditar_carrinho_kit",
+    "validar_documento_b2b"
+  ],
+  "sample_payload": {
+    "subtotal_carrinho": 320.0,
+    "custo_mercadoria": 135.0,
+    "mdr_cartao_parcelado_pct": 11.8,
+    "taxa_pix_pct": 0.99,
+    "margem_minima_alvo_pct": 25.0
+  },
+  "scopes": [
+    "read_orders",
+    "write_orders",
+    "read_products",
+    "write_coupons"
+  ],
+  "payment_url": "https://buy.stripe.com/4gMeVf53X5u2ggI8ob9MY04"
+}
